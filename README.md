@@ -1,4 +1,4 @@
 # Splunk-SMB-BruteForce-Detection
 SMB brute-force detection and investigation using Splunk Enterprise in a home lab.
 ## Lab Evidence
-!Splunk Detection Results](./brute-force-detection-results.png)
+![Splunk Detection Results](./brute-force-detection-results.png)
